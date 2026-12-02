@@ -4,15 +4,17 @@
 
 Syphon est une app Mac qui enregistre les vidéos, les images et l’audio d’une page web. Collez un lien, cliquez sur **Analyser**, puis sur **Télécharger** ou **Enregistrer** pour ce que vous voulez.
 
-**[Télécharger Syphon](https://github.com/Lybre-ca/Syphon-releases/releases/latest/download/Syphon.zip)** · macOS 14 Sonoma ou plus récent · [Toutes les versions](https://github.com/Lybre-ca/Syphon-releases/releases)
+**[Télécharger Syphon](https://github.com/Lybre-ca/Syphon-releases/releases/latest/download/Syphon.dmg)** · macOS 14 Sonoma ou plus récent · [Toutes les versions](https://github.com/Lybre-ca/Syphon-releases/releases)
 
 ## Installation
 
-1. Téléchargez **Syphon.zip** avec le lien ci-dessus et ouvrez-le. Vous obtenez **Syphon.app**.
-2. Glissez **Syphon** dans votre dossier **Applications**.
-3. Ouvrez-le. La première fois, macOS indique qu’il ne peut pas vérifier l’app. Cliquez sur **OK**, puis allez dans **Réglages Système › Confidentialité et sécurité**, faites défiler vers le bas et cliquez sur **Ouvrir quand même** à côté de Syphon. Vous ne le faites qu’une fois.
+1. Téléchargez **Syphon.dmg** avec le lien ci-dessus et ouvrez-le. Une fenêtre montre **Syphon** et votre dossier **Applications**.
+2. Glissez **Syphon** sur **Applications**. Si vous ouvrez Syphon d’ailleurs (l’image disque ou votre dossier Téléchargements), il propose de s’y déplacer. Cliquez alors sur **Déplacer dans Applications**. C’est là qu’il peut se mettre à jour.
+3. Ouvrez Syphon à partir de votre dossier Applications. La première fois, macOS indique qu’il ne peut pas vérifier l’app. Cliquez sur **OK**, puis allez dans **Réglages Système › Confidentialité et sécurité**, faites défiler vers le bas et cliquez sur **Ouvrir quand même** à côté de Syphon. Vous ne le faites qu’une fois.
 
 Syphon se met à jour tout seul. Quand une nouvelle version est disponible, il vous le dit à l’ouverture. Cliquez sur **Installer** et il redémarre avec la nouvelle version. Vous pouvez aussi vérifier en tout temps avec **Syphon › Rechercher les mises à jour…**.
+
+Chaque version de la [page des versions](https://github.com/Lybre-ca/Syphon-releases/releases) a aussi un fichier **Syphon.zip**. C’est celui que Syphon utilise pour ses mises à jour. Pour l’installation, prenez **Syphon.dmg**.
 
 ## Ce que Syphon peut obtenir
 

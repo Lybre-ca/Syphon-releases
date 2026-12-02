@@ -4,15 +4,17 @@
 
 Syphon is a Mac app that saves the videos, images and audio from a web page. Paste a link, click **Analyze**, then **Download** or **Record** what you want.
 
-**[Download Syphon](https://github.com/Lybre-ca/Syphon-releases/releases/latest/download/Syphon.zip)** · macOS 14 Sonoma or later · [All versions](https://github.com/Lybre-ca/Syphon-releases/releases)
+**[Download Syphon](https://github.com/Lybre-ca/Syphon-releases/releases/latest/download/Syphon.dmg)** · macOS 14 Sonoma or later · [All versions](https://github.com/Lybre-ca/Syphon-releases/releases)
 
 ## Installing
 
-1. Download **Syphon.zip** from the link above and open it. That gives you **Syphon.app**.
-2. Drag **Syphon** into your **Applications** folder.
-3. Open it. The first time, macOS says it can't verify the app. Click **Done**, then go to **System Settings › Privacy & Security**, scroll down and click **Open Anyway** next to Syphon. You only do this once.
+1. Download **Syphon.dmg** from the link above and open it. A window shows **Syphon** and your **Applications** folder.
+2. Drag **Syphon** onto **Applications**. If you open Syphon from anywhere else (the disk image, or your Downloads folder), it offers to move itself there: click **Move to Applications**. That's where it can keep itself up to date.
+3. Open Syphon from your Applications folder. The first time, macOS says it can't verify the app. Click **Done**, then go to **System Settings › Privacy & Security**, scroll down and click **Open Anyway** next to Syphon. You only do this once.
 
 Syphon updates itself. When a new version is out, it tells you when you open it. Click **Install Update** and it restarts on the new version. You can also check any time with **Syphon › Check for Updates…**.
+
+Each version on the [releases page](https://github.com/Lybre-ca/Syphon-releases/releases) also has a **Syphon.zip**: that's the file Syphon's updates use. To install, take **Syphon.dmg**.
 
 ## What Syphon can get
 

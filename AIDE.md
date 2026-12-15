@@ -20,6 +20,7 @@ Chaque version de la [page des versions](https://github.com/Lybre-ca/Syphon-rele
 
 - **Fichiers et flux.** Les vidéos, images et sons que la page charge directement, y compris la vidéo en continu, en pleine qualité.
 - **Des sites comme YouTube et Vimeo.** Syphon utilise un outil appelé yt-dlp, qui sait obtenir les vidéos de [nombreux sites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md).
+- **Pitch, Instagram et Pinterest.** Toutes les vidéos d’une présentation Pitch, et des publications Instagram et des tableaux Pinterest entiers.
 - **Les lecteurs qu’on ne peut pas télécharger.** Syphon lit la vidéo dans sa propre fenêtre et l’enregistre. L’enregistrement dure aussi longtemps que la vidéo, et vous pouvez continuer à travailler pendant ce temps.
 - **Google Slides, Docs et Sheets.** Les images et vidéos d’origine qu’ils contiennent, pour les fichiers que vous pouvez ouvrir.
 - **Les fichiers Figma.** Les images d’origine utilisées dans le fichier.

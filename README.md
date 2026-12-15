@@ -20,6 +20,7 @@ Each version on the [releases page](https://github.com/Lybre-ca/Syphon-releases/
 
 - **Files and streams.** Videos, images and audio that the page loads directly, including streaming video, saved at full quality.
 - **Sites like YouTube and Vimeo.** Syphon uses a tool called yt-dlp, which knows how to get videos from [many sites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md).
+- **Pitch, Instagram and Pinterest.** Every video in a Pitch presentation, and whole Instagram posts and Pinterest boards.
 - **Players that can't be downloaded.** Syphon plays the video in its own window and records it. Recording takes as long as the video, and you can keep working meanwhile.
 - **Google Slides, Docs and Sheets.** The original images and videos inside, for files you can open.
 - **Figma files.** The original images used in the file.
